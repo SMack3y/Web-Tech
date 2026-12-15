@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Positioning Lab - Exercise 1</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px;
+    background: #eee;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    overflow: auto;
+}
+
+.box {
+    width: 48%;
+    height: 180px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+}
+
+.navy {
+    background: #062342;
+    float: left;
+}
+
+.teal {
+    background: #35c5c7;
+    float: right;
+}
+
+.footer {
+    clear: both;
+    background: #666;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+    <div class="box navy">Navy</div>
+    <div class="box teal">Teal</div>
+    <div class="footer">Footer</div>
+</div>
+</body>
+</html>

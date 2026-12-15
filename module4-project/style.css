@@ -1,0 +1,143 @@
+
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Header Styling */
+header {
+    background: linear-gradient(135deg, #3546a5, #8055c7);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* Navigation Styling */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: #252b55;
+    padding: 15px;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a9c8ff;
+}
+
+/* Main Content */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Content Sections */
+.content-box {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.content-box h2 {
+    color: #3546a5;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #8055c7;
+    padding-bottom: 8px;
+}
+
+/* Interest Cards Using Flexbox */
+.interest-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.interest-card {
+    flex: 1;
+    background-color: #eef0ff;
+    padding: 20px;
+    border-radius: 8px;
+    border-left: 4px solid #8055c7;
+}
+
+.interest-card h3 {
+    color: #3546a5;
+    margin-bottom: 10px;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #252b55;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Responsive Design for Tablets and Phones */
+@media screen and (max-width: 768px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    .interest-container {
+        flex-direction: column;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
+
+/* Smaller Mobile Screens */
+@media screen and (max-width: 480px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .content-box {
+        padding: 18px;
+    }
+}
